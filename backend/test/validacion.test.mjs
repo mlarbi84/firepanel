@@ -6,7 +6,7 @@ import { validarPkg, validarId, validarUrlApk, sanitizarNombreApk } from '../val
 test('validarPkg acepta packages Android reales', () => {
   for (const p of [
     'org.jellyfin.androidtv',
-    'com.lagradost.cloudstream3',
+    'org.fdroid.fdroid',
     'com.teamsmart.videomanager.tv',
     'org.xbmc.kodi',
     'org.videolan.vlc',
@@ -43,7 +43,7 @@ test('validarPkg rechaza intentos de inyeccion shell', () => {
 });
 
 test('validarId acepta ids del catalogo', () => {
-  for (const id of ['stremio', 'smart-youtube-tv', 'kodi', 'vlc', 'jellyfin-tv', 'a', 'my_app_1', '0']) {
+  for (const id of ['newpipe', 'smart-youtube-tv', 'kodi', 'vlc', 'jellyfin-tv', 'a', 'my_app_1', '0']) {
     assert.equal(validarId(id), id);
   }
 });

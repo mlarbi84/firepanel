@@ -7,7 +7,7 @@
 //   GET  /                     -> panel.html
 //   GET  /api/catalogo         -> catalogo.json
 //   GET  /api/estado           -> [{id, instalada}, ...]
-//   GET  /api/stream?op=install&id=stremio    (SSE, logs en vivo)
+//   GET  /api/stream?op=install&id=kodi    (SSE, logs en vivo)
 //   GET  /api/stream?op=uninstall&package=... (SSE)
 //   POST /api/launch           -> {package}
 //   POST /api/stop             -> {package}
