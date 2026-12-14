@@ -1,7 +1,7 @@
 {
   "_comentario": "Catalogo ampliado. URLs verificadas con GitHub Releases API.",
   "stick": {
-    "ip": "192.168.68.71",
+    "ip": "192.168.1.50",
     "modelo": "Fire TV Stick 4K Plus",
     "abi": "armeabi-v7a",
     "android": "11"
@@ -9,23 +9,13 @@
   "apps": [
     {
       "id": "smart-youtube-tv",
-      "nombre": "SmartTube (YouTube sin ads)",
+      "nombre": "SmartTube",
       "package": "com.teamsmart.videomanager.tv",
       "url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_armeabi-v7a.apk",
       "fuente": {"tipo":"github","repo":"yuliskov/SmartTube","patron":"stable_.*_armeabi-v7a\\.apk$"},
       "categoria": "streaming",
-      "descripcion": "YouTube sin anuncios, sin cuenta. Diseñado para mando TV. Open source.",
+      "descripcion": "Cliente de YouTube open source, sin cuenta, diseñado para mando TV.",
       "orden_recomendado": 1
-    },
-    {
-      "id": "cloudstream",
-      "nombre": "CloudStream 3",
-      "package": "com.lagradost.cloudstream3",
-      "url": "https://github.com/recloudstream/cloudstream/releases/download/v4.9.1/4.9.1.apk",
-      "fuente": {"tipo":"github","repo":"recloudstream/cloudstream","patron":"\\.apk$"},
-      "categoria": "streaming",
-      "descripcion": "Alternativa open source a Stremio. Agregador con addons/providers.",
-      "orden_recomendado": 2
     },
     {
       "id": "jellyfin-tv",
@@ -89,12 +79,12 @@
     },
     {
       "id": "twire",
-      "nombre": "Twire (Twitch sin ads)",
+      "nombre": "Twire (cliente de Twitch)",
       "package": "com.perflyst.twire",
       "url": "https://github.com/twireapp/Twire/releases/download/v2.12.3/Twire-2.12.3.apk",
       "fuente": {"tipo":"github","repo":"twireapp/Twire","patron":"Twire-.*\\.apk$"},
       "categoria": "streaming",
-      "descripcion": "Cliente Twitch open source, sin anuncios.",
+      "descripcion": "Cliente de Twitch open source.",
       "orden_recomendado": 8
     },
     {
@@ -216,16 +206,6 @@
       "categoria": "tools",
       "descripcion": "Mando a distancia Kodi oficial. Para controlarlo desde el movil.",
       "orden_recomendado": 32
-    },
-    {
-      "id": "stremio",
-      "nombre": "Stremio (requiere APK manual)",
-      "package": "com.stremio.one",
-      "url": "",
-      "fuente": {"tipo":"manual","nota":"Stremio retiró su APK publica para Android TV. Baja el APK desde https://www.stremio.com/download y arrastralo al panel para instalarlo."},
-      "categoria": "streaming",
-      "descripcion": "Descargalo desde stremio.com, arrastralo al panel (drag & drop) y se instala.",
-      "orden_recomendado": 99
     }
   ]
 }
